@@ -20,6 +20,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v6.4.0 | [`v6.4.0`](https://github.com/chainguard-actions/actions-setup-node/tree/v6.4.0) | [`48b55a0`](https://github.com/actions/setup-node/commit/48b55a011bda9f5d6aeb4c2d9c7362e8dae4041e) | — |
 | v7.0.0 | [`v7.0.0`](https://github.com/chainguard-actions/actions-setup-node/tree/v7.0.0) | [`8207627`](https://github.com/actions/setup-node/commit/820762786026740c76f36085b0efc47a31fe5020) | [`HARDENING.md`](https://github.com/chainguard-actions/actions-setup-node/blob/v7.0.0/HARDENING.md) |
 | v7.1.0 | [`v7.1.0`](https://github.com/chainguard-actions/actions-setup-node/tree/v7.1.0) | [`949feb2`](https://github.com/actions/setup-node/commit/949feb2413d6458794dcd2491c4babbbce0c15c1) | [`HARDENING.md`](https://github.com/chainguard-actions/actions-setup-node/blob/v7.1.0/HARDENING.md) |
+| v7.2.0 | [`v7.2.0`](https://github.com/chainguard-actions/actions-setup-node/tree/v7.2.0) | [`8fccf15`](https://github.com/actions/setup-node/commit/8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce) | [`HARDENING.md`](https://github.com/chainguard-actions/actions-setup-node/blob/v7.2.0/HARDENING.md) |
 
 ## Privacy
 
